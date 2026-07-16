@@ -1,0 +1,5 @@
+config:
+  guestbook-monitoring:isMinikube: true
+  guestbook-monitoring:nodeAddress: localhost
+  guestbook-monitoring:grafanaAdminPassword:
+    secure: REPLACE_WITH_VALUE_CREATED_BY_PULUMI_CONFIG_SET_SECRET

@@ -1,0 +1,25 @@
+{
+  "name": "pulumi-guestbook-monitoring",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kubernetes Guestbook with Prometheus and Grafana monitoring",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "preview": "pulumi preview",
+    "deploy": "pulumi up",
+    "destroy": "pulumi destroy"
+  },
+  "dependencies": {
+    "@pulumi/kubernetes": "4.28.0",
+    "@pulumi/pulumi": "3.228.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.14",
+    "typescript": "^5.0.0"
+  },
+  "license": "Apache-2.0",
+  "allowScripts": {
+    "@pulumi/kubernetes@4.28.0": true,
+    "protobufjs@7.6.5": true
+  }
+}

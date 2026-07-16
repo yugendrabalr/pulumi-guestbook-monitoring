@@ -1,0 +1,21 @@
+name: guestbook-monitoring
+runtime: nodejs
+description: Kubernetes Guestbook application with Prometheus and Grafana monitoring
+template:
+  config:
+    isMinikube:
+      description: Set true when using Minikube. Grafana will use a NodePort service.
+      default: true
+    nodeAddress:
+      description: Address used to build the Grafana NodePort URL.
+      default: localhost
+    appNamespace:
+      description: Namespace used for the Guestbook application.
+      default: guestbook
+    monitoringNamespace:
+      description: Namespace used for Prometheus and Grafana.
+      default: monitoring
+    grafanaAdminPassword:
+      description: Grafana administrator password. Set this as a Pulumi secret.
+      secret: true
+      default: guestbook-admin
